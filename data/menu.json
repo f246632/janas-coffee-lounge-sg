@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "name": "Coffee Specialties",
+      "items": [
+        {"name": "Espresso", "description": "Classic Italian espresso", "price": "2.50€"},
+        {"name": "Cappuccino", "description": "Espresso with steamed milk foam", "price": "3.50€"},
+        {"name": "Latte Macchiato", "description": "Layered espresso and milk", "price": "3.80€"},
+        {"name": "Flat White", "description": "Velvety microfoam and espresso", "price": "3.90€"},
+        {"name": "Cold Brew", "description": "Smooth, refreshing cold coffee", "price": "4.20€"}
+      ]
+    },
+    {
+      "name": "Cocktails & Drinks",
+      "items": [
+        {"name": "Aperol Spritz", "description": "Classic Italian aperitif", "price": "7.50€"},
+        {"name": "Moscow Mule", "description": "Vodka, ginger beer, lime", "price": "8.00€"},
+        {"name": "Mojito", "description": "Rum, mint, lime, soda", "price": "8.50€"},
+        {"name": "House Cocktail", "description": "Our signature creation", "price": "9.00€"}
+      ]
+    },
+    {
+      "name": "Fresh Juices & Smoothies",
+      "items": [
+        {"name": "Orange Juice", "description": "Freshly squeezed", "price": "4.50€"},
+        {"name": "Green Smoothie", "description": "Spinach, apple, banana, ginger", "price": "5.50€"},
+        {"name": "Berry Blast", "description": "Mixed berries, yogurt", "price": "5.50€"}
+      ]
+    },
+    {
+      "name": "Snacks & Treats",
+      "items": [
+        {"name": "Croissant", "description": "Butter croissant, freshly baked", "price": "2.80€"},
+        {"name": "Avocado Toast", "description": "Sourdough, avocado, chili flakes", "price": "6.50€"},
+        {"name": "Cake of the Day", "description": "Ask for today's selection", "price": "4.50€"},
+        {"name": "Cookies", "description": "Homemade cookies", "price": "2.50€"}
+      ]
+    }
+  ]
+}

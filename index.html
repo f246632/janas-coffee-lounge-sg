@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jana's Coffee Lounge SG - Your cozy cocktail bar and coffee lounge in Berlin Neukölln. Exquisite coffee, handcrafted cocktails, and delicious treats.">
+    <meta name="keywords" content="cafe, coffee, cocktails, Berlin, Neukölln, cocktail bar, coffee lounge">
+    <meta name="author" content="Jana's Coffee Lounge SG">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Jana's Coffee Lounge SG - Cocktail Bar & Coffee Lounge Berlin">
+    <meta property="og:description" content="Exquisite coffee specialties, handcrafted cocktails, and delicious treats in Berlin Neukölln">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/source/hero-1.jpg">
+
+    <title>Jana's Coffee Lounge SG - Cocktail Bar & Coffee Lounge Berlin Neukölln</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h2>Jana's Coffee Lounge</h2>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Jana's Coffee Lounge SG</h1>
+            <p class="hero-subtitle">Your Cozy Corner in Berlin Neukölln</p>
+            <p class="hero-description">Exquisite Coffee | Handcrafted Cocktails | Delicious Treats</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#location" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Welcome to Our Lounge</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Jana's Coffee Lounge SG is your perfect retreat in the heart of Berlin Neukölln, where exceptional coffee meets creative cocktails in a warm, inviting atmosphere.</p>
+                    <p>We take pride in offering an exquisite selection of handcrafted coffee specialties, from classic espresso to modern cold brews, alongside our carefully curated cocktail menu. Whether you're starting your day with a perfect cappuccino or unwinding with a refreshing aperitif, we create moments that matter.</p>
+                    <p>Our cozy lounge combines the best of both worlds - a relaxing coffee house by day and a vibrant cocktail bar by evening. Every drink is crafted with passion, every treat is made with care, and every guest is welcomed like family.</p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">☕</div>
+                            <h3>Premium Coffee</h3>
+                            <p>Expertly roasted beans, perfectly brewed</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🍹</div>
+                            <h3>Creative Cocktails</h3>
+                            <p>Handcrafted drinks with fresh ingredients</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🥐</div>
+                            <h3>Fresh Treats</h3>
+                            <p>Delicious pastries and healthy snacks</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🎵</div>
+                            <h3>Cozy Atmosphere</h3>
+                            <p>Comfortable seating, great music, warm vibes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Crafted with passion, served with love</p>
+            </div>
+
+            <div class="menu-content" id="menuContent">
+                <!-- Menu will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Step inside our cozy lounge</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-image="hero-1.jpg">
+                    <img src="images/source/hero-1.jpg" alt="Jana's Coffee Lounge Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="gallery-1.jpg">
+                    <img src="images/source/gallery-1.jpg" alt="Coffee and Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="gallery-2.jpg">
+                    <img src="images/source/gallery-2.jpg" alt="Cozy Seating Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="gallery-3.jpg">
+                    <img src="images/source/gallery-3.jpg" alt="Drinks and Treats" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="gallery-4.jpg">
+                    <img src="images/source/gallery-4.jpg" alt="Lounge Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="interior-1.jpg">
+                    <img src="images/source/interior-1.jpg" alt="Interior Design" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="interior-2.jpg">
+                    <img src="images/source/interior-2.jpg" alt="Bar Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="atmosphere-1.jpg">
+                    <img src="images/source/atmosphere-1.jpg" alt="Evening Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="atmosphere-2.jpg">
+                    <img src="images/source/atmosphere-2.jpg" alt="Relaxing Ambiance" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="atmosphere-3.jpg">
+                    <img src="images/source/atmosphere-3.jpg" alt="Coffee Lounge Vibes" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="reviews-grid" id="reviewsContent">
+                <!-- Reviews will be loaded via JavaScript -->
+            </div>
+
+            <div class="reviews-cta">
+                <a href="https://www.google.com/maps/search/?api=1&query=Jana%60s%20Coffee%20Lounge%20SG&query_place_id=ChIJWTsQdipPqEcR8DYVlUIGFq4" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Read More Reviews on Google</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section location-section" id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visit Us</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3>📍 Address</h3>
+                        <p>Kienitzer Str. 114<br>12049 Berlin, Deutschland</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>📞 Phone</h3>
+                        <p><a href="tel:+493081301916">030 81 30 19 16</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🕐 Opening Hours</h3>
+                        <p>Please call for current opening hours</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🚇 Getting Here</h3>
+                        <p>Located in Berlin Neukölln<br>
+                        Easily accessible by public transport</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2429.7!2d13.4!3d52.48!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a84e2a741b3b59%3A0xae16065142159af0!2sKienitzer%20Str.%20114%2C%2012049%20Berlin!5e0!3m2!1sen!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-details">
+                        <p><strong>Phone:</strong> <a href="tel:+493081301916">030 81 30 19 16</a></p>
+                        <p><strong>Address:</strong> Kienitzer Str. 114, 12049 Berlin</p>
+                        <p><strong>Neighborhood:</strong> Neukölln, Berlin</p>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Jana%60s%20Coffee%20Lounge%20SG&query_place_id=ChIJWTsQdipPqEcR8DYVlUIGFq4" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Google Maps">
+                                <span>📍</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Jana's Coffee Lounge SG</h3>
+                    <p>Your cozy corner in Berlin Neukölln</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Kienitzer Str. 114<br>12049 Berlin</p>
+                    <p>Phone: <a href="tel:+493081301916">030 81 30 19 16</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Jana's Coffee Lounge SG. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+        <img src="" alt="" id="lightboxImage">
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

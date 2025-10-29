@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "Multiple reviews",
+  "reviews": [
+    {
+      "author": "Google User",
+      "rating": 5,
+      "text": "Gemütliche Atmosphäre mit exzellentem Kaffee. Der perfekte Ort zum Entspannen in Neukölln!",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Visitor",
+      "rating": 4,
+      "text": "Great coffee selection and friendly service. The interior is cozy and welcoming.",
+      "date": "2024"
+    },
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Mein Lieblingscafé in der Gegend! Tolle Getränke und leckere Snacks.",
+      "date": "2024"
+    }
+  ]
+}
